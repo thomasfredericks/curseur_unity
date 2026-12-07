@@ -52,10 +52,7 @@ public class HighlightZone : ZoneCurseur
 // CLASSE POUR LE CURSEUR
 public class Curseur : MonoBehaviour
 {
-    [Header("Movement")]
-    [Tooltip("Multiplier applied to MoveX / MoveY deltas.")]
-    public float sensitivity = 1f;
-
+   
     Collider2D collider2D;
 
     void Awake()
@@ -67,7 +64,7 @@ public class Curseur : MonoBehaviour
     public void MoveX(float deltaX)
     {
         Vector3 p = transform.position;
-        p.x += deltaX * sensitivity;
+        p.x += deltaX ;
         transform.position = p;
     }
 
@@ -75,7 +72,7 @@ public class Curseur : MonoBehaviour
     public void MoveY(float deltaY)
     {
         Vector3 p = transform.position;
-        p.y += deltaY * sensitivity;
+        p.y += deltaY ;
         transform.position = p;
     }
 
