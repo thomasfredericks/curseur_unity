@@ -266,7 +266,7 @@ GameObject:
   - component: {fileID: 265594934}
   - component: {fileID: 265594933}
   m_Layer: 0
-  m_Name: Game Manager
+  m_Name: Input Manager
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -284,8 +284,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dc14dff03dec3db4581614d187f48b8b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  moveSpeed: 0.1
   curseur: {fileID: 1141683728}
+  utiliserLaSouris: 1
+  vitesseSouris: 0.01
+  utiliserLeClavier: 1
+  vitesseClavier: 0.1
 --- !u!4 &265594934
 Transform:
   m_ObjectHideFlags: 0
@@ -403,9 +406,9 @@ GameObject:
   m_Component:
   - component: {fileID: 1141683727}
   - component: {fileID: 1141683726}
-  - component: {fileID: 1141683728}
   - component: {fileID: 1141683730}
   - component: {fileID: 1141683729}
+  - component: {fileID: 1141683728}
   m_Layer: 0
   m_Name: Curseur
   m_TagString: Untagged
@@ -492,7 +495,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c7ef71b4a07344a34930014e45f2c28b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  sensitivity: 1
+  maximum: {x: 8, y: 4}
+  minimum: {x: -8, y: -4}
 --- !u!50 &1141683729
 Rigidbody2D:
   serializedVersion: 4

@@ -57,6 +57,12 @@ public class Curseur : MonoBehaviour
    
     Collider2D col;
 
+        [SerializeField]
+    Vector2 maximum;
+    
+    [SerializeField]
+    Vector2 minimum;
+
     void Awake()
     {
         col = GetComponent<Collider2D>();
@@ -67,6 +73,8 @@ public class Curseur : MonoBehaviour
     {
         Vector3 p = transform.position;
         p.x += deltaX ;
+        if ( p.x < minimum.x ) p.x = minimum.x;
+        if ( p.x > maximum.x ) p.x = maximum.x;
         transform.position = p;
     }
 
@@ -75,7 +83,10 @@ public class Curseur : MonoBehaviour
     {
         Vector3 p = transform.position;
         p.y += deltaY ;
+        if ( p.y < minimum.y ) p.y = minimum.y;
+        if ( p.y > maximum.y ) p.y = maximum.y;
         transform.position = p;
+        
     }
 
     /// <summary>
